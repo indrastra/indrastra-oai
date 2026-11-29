@@ -1,0 +1,17 @@
+name = "indrastra-oai"
+main = "src/index.js"
+compatibility_date = "2026-11-29"
+workers_dev = true
+
+[vars]
+REPOSITORY_NAME = "IndraStra Global"
+BASE_URL = "https://oai.indrastra.com/"
+SOURCE_FEED_URL = "https://www.indrastra.com/feeds/posts/default?alt=atom"
+ADMIN_EMAIL = "info@indrastra.com"
+PAGE_SIZE = "100"
+SOURCE_PAGE_SIZE = "500"
+MAX_SOURCE_PAGES = "10"
+CACHE_TTL_SECONDS = "300"
+REPOSITORY_IDENTIFIER = "indrastra.com"
+
+# Local-development configuration only. No deployment workflow is included.
